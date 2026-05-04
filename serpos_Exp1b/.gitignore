@@ -1,0 +1,22 @@
+.DS_Store
+__pycache__/
+.vscode/
+.log
+~$*
+*.tmp
+
+# Dependencies
+node_modules/
+
+# Local jsPsych build/cache output
+.jspsych-builder/
+packaged/
+
+# Word temporary
+# ~$*.doc*
+
+# Excel temporary
+# ~$*.xls*
+
+# PowerPoint temporary
+# ~$*.ppt*

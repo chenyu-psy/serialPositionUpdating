@@ -1,0 +1,16 @@
+# macOS Finder metadata
+.DS_Store
+
+# Local editor and temporary files
+.vscode/
+*.log
+*.tmp
+~$*
+
+# Python cache files that may appear during analysis or helper scripts
+__pycache__/
+
+# JavaScript dependencies and local build output
+node_modules/
+.jspsych-builder/
+packaged/
